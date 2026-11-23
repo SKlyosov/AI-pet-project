@@ -1,15 +1,15 @@
 ---
 gsd_state_version: "1.0"
 current_phase: 2
-current_phase_name: Аккаунты и профиль (Identity & Profile)
+current_phase_name: UX — дизайн всего продукта
 status: planning
-stopped_at: Phase 1 complete, ready to plan Phase 2
-last_updated: "2026-11-23T19:22:34.792Z"
+stopped_at: ROADMAP restructured UX-first, ready to plan Phase 2 (UX)
+last_updated: "2026-11-23T20:05:00.000Z"
 last_activity: 2026-11-23
-last_activity_desc: Phase 1 complete, transitioned to Phase 2
+last_activity_desc: ROADMAP restructured to UX-first horizontal layers (12 phases)
 state_head: f553a345f00a5ade27281294ab87cd1dc76b598b
 progress:
-  total_phases: 10
+  total_phases: 12
   completed_phases: 1
   total_plans: 4
   completed_plans: 4
@@ -23,16 +23,16 @@ progress:
 See: .planning/PROJECT.md (updated 2026-11-23)
 
 **Core value:** Объявление частного лица находят покупателя — оно не тонет среди коммерческих предложений.
-**Current focus:** Phase 2 — перед планированием ожидается перестройка ROADMAP на UX-first (решение пользователя; см. claude-mem #352)
+**Current focus:** Phase 2 — UX — дизайн всего продукта (UX-first ROADMAP применён; Python не трогать до фазы 3)
 
 ## Current Position
 
-Phase: 2 — Аккаунты и профиль (Identity & Profile)
+Phase: 2 — UX — дизайн всего продукта
 Plan: Not started
 Status: Ready to plan
-Last activity: 2026-11-23 — Phase 1 complete, transitioned to Phase 2
+Last activity: 2026-11-23 — ROADMAP restructured to UX-first (12 phases)
 
-Progress: [█░░░░░░░░░] 10%
+Progress: [█░░░░░░░░░] 8%
 
 ## Performance Metrics
 
@@ -89,7 +89,7 @@ None yet.
 
 ### Blockers/Concerns
 
-- [Roadmap]: перестройка на горизонтальные слои (UX → UI → бэкенд) решена пользователем, но ещё не применена к ROADMAP.md — первый шаг фазы 2; вместе с ней снимается Mode: mvp с фаз 1–3 и вводится запрет Python-правок до фазы UI
+- [Resolved 2026-11-23]: ROADMAP перестроен на UX-first (12 фаз: 1 фундамент → 2 UX → 3 UI → 4–11 бэкенд → 12 запуск); Mode: mvp снят с фаз 1–3; запрет Python-правок до фазы 3 (UI) зашит в критерии фаз 2–3. Блокеров нет
 
 ## Deferred Items
 
@@ -99,6 +99,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-11-23T19:25:00Z
-Stopped at: Phase 1 complete (verified passed 22/22, UAT 3/3, CI green); next — ROADMAP restructure to UX-first, then /gsd-discuss-phase 2
+Last session: 2026-11-23T20:05:00Z
+Stopped at: ROADMAP restructured to UX-first (12 phases, traceability 33/33); next — cut branch gsd/phase-02-<slug from init.execute-phase>, then /gsd-discuss-phase 2
 Resume file: None
