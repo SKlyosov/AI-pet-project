@@ -3,16 +3,16 @@ gsd_state_version: "1.0"
 current_phase: 2
 current_phase_name: UX — дизайн всего продукта
 status: executing
-stopped_at: Completed 02-01-PLAN.md
-last_updated: "2026-11-28T20:08:32Z"
+stopped_at: Completed 02-02-PLAN.md
+last_updated: "2026-11-29T00:32:00+04:00"
 last_activity: 2026-11-29
-last_activity_desc: Plan 02-01 executed — docs/DESIGN.md skeleton (tracer)
-state_head: 7e39debe9c594d81a255d3dc968fa9c06e1f2d1b
+last_activity_desc: Plan 02-02 executed — DESIGN.md §3.1/§3.2 cards E-01…E-10
+state_head: 79574969577f2f9666a33b711d0025e4cd6a0680
 progress:
   total_phases: 12
   completed_phases: 1
   total_plans: 9
-  completed_plans: 5
+  completed_plans: 6
   percent: 8
 ---
 
@@ -28,16 +28,16 @@ See: .planning/PROJECT.md (updated 2026-11-23)
 ## Current Position
 
 Phase: 2 (UX — дизайн всего продукта) — EXECUTING
-Plan: 2 of 5
-Status: Executing Phase 2 (02-01 complete)
-Last activity: 2026-11-29 — Plan 02-01 executed: docs/DESIGN.md skeleton (tracer)
+Plan: 3 of 5
+Status: Executing Phase 2 (02-01, 02-02 complete)
+Last activity: 2026-11-29 — Plan 02-02 executed: DESIGN.md §3.1/§3.2 cards E-01…E-10
 
 Progress: [█░░░░░░░░░] 8%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 5
+- Total plans completed: 6
 - Average duration: —
 - Total execution time: —
 
@@ -61,6 +61,7 @@ Progress: [█░░░░░░░░░] 8%
 | Phase 01 P03 | 24min | 3 tasks | 23 files |
 | Phase 01 P04 | 6min | 2 tasks | 2 files |
 | Phase 02 P01 | 23min | 2 tasks | 1 file (docs/DESIGN.md) |
+| Phase 02 P02 | 12min | 2 tasks | 1 file (docs/DESIGN.md) |
 
 ## Accumulated Context
 
@@ -87,6 +88,10 @@ Recent decisions affecting current work:
 - [Phase 02]: 02-01: числа site.css вне 4px-шкалы маппятся правилом «ближайшее меньшее» с документированием в §1.7 (border-radius 10px→radius-2, margin 2.5rem→space-8); точные попадания — 1.5rem/2rem→space-6/space-8
 - [Phase 02]: 02-01: строки-образцы §5 и сценарий A §4 используют финальную нумерацию инвентаря из планов 02-02/02-03 (E-11 создание, E-15 диалог) — RESEARCH-пример «E-10 Создание» устарел и не использован
 - [Phase 02]: dispatch-state оркестратора (STATE.md позиция, _auto_chain_active=false) коммитится отдельным housekeeping-коммитом до первой задачи плана — иначе SC-5 diff-гейт красный на чужих изменениях baseline
+- [Phase 02]: 02-02: REQ-нумерация карточек выверена по дословному REQUIREMENTS.md (подтверждение e-mail = AUTH-02, вход+сессия = AUTH-03, восстановление = AUTH-04) — в карточках плана нумерация была сдвинута на единицу; группа AUTH-01…05 покрыта полностью
+- [Phase 02]: 02-02: анти-перебор распространён на регистрацию — занятый адрес даёт нейтральный E-01.err-email-conflict без подтверждения существования аккаунта (иначе перебор обходил бы T-2-02 через форму регистрации)
+- [Phase 02]: 02-02: буква-аватар (D-01) — детерминированная первая буква имени на color-accent круге; поля «аватар» в PROF-01 нет, поверхность загрузки файлов не вводится; правило определено в E-06 и переиспользовано в E-08/E-09
+- [Phase 02]: 02-02: E-09 без контактов — связь с продавцом всегда через E-07 (PII-контракт T-2-01 привязан к одному POST-действию); e-mail в профиле — только чтение (смена адреса вне v1); комментарий жалобы ≤512 — единый лимит текстовых полей
 
 ### Pending Todos
 
@@ -104,6 +109,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-11-28T20:08:32Z
-Stopped at: Completed 02-01-PLAN.md
-Resume file: None (next: 02-02-PLAN.md, wave 2)
+Last session: 2026-11-29T00:32:00+04:00
+Stopped at: Completed 02-02-PLAN.md
+Resume file: None (next: 02-03-PLAN.md, wave 3)
