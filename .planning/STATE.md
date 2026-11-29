@@ -3,16 +3,16 @@ gsd_state_version: "1.0"
 current_phase: 2
 current_phase_name: UX — дизайн всего продукта
 status: executing
-stopped_at: Completed 02-02-PLAN.md
-last_updated: "2026-11-29T00:32:00+04:00"
+stopped_at: Completed 02-03-PLAN.md
+last_updated: "2026-11-29T20:38:00+04:00"
 last_activity: 2026-11-29
-last_activity_desc: Plan 02-02 executed — DESIGN.md §3.1/§3.2 cards E-01…E-10
-state_head: 79574969577f2f9666a33b711d0025e4cd6a0680
+last_activity_desc: Plan 02-03 executed — DESIGN.md §3.3 cards E-11…E-15, §4 five transition maps, mail.* dictionary
+state_head: 0fb78d02e9eb3a464eec5729bac3a9033182401e
 progress:
   total_phases: 12
   completed_phases: 1
   total_plans: 9
-  completed_plans: 6
+  completed_plans: 7
   percent: 8
 ---
 
@@ -28,16 +28,16 @@ See: .planning/PROJECT.md (updated 2026-11-23)
 ## Current Position
 
 Phase: 2 (UX — дизайн всего продукта) — EXECUTING
-Plan: 3 of 5
-Status: Executing Phase 2 (02-01, 02-02 complete)
-Last activity: 2026-11-29 — Plan 02-02 executed: DESIGN.md §3.1/§3.2 cards E-01…E-10
+Plan: 4 of 5
+Status: Executing Phase 2 (02-01, 02-02, 02-03 complete)
+Last activity: 2026-11-29 — Plan 02-03 executed: DESIGN.md §3.3 E-11…E-15, §4 пять карт SC-2, mail.*-словарь
 
 Progress: [█░░░░░░░░░] 8%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 6
+- Total plans completed: 7
 - Average duration: —
 - Total execution time: —
 
@@ -62,6 +62,7 @@ Progress: [█░░░░░░░░░] 8%
 | Phase 01 P04 | 6min | 2 tasks | 2 files |
 | Phase 02 P01 | 23min | 2 tasks | 1 file (docs/DESIGN.md) |
 | Phase 02 P02 | 12min | 2 tasks | 1 file (docs/DESIGN.md) |
+| Phase 02 P03 | 25min | 3 tasks | 1 file (docs/DESIGN.md) |
 
 ## Accumulated Context
 
@@ -92,6 +93,10 @@ Recent decisions affecting current work:
 - [Phase 02]: 02-02: анти-перебор распространён на регистрацию — занятый адрес даёт нейтральный E-01.err-email-conflict без подтверждения существования аккаунта (иначе перебор обходил бы T-2-02 через форму регистрации)
 - [Phase 02]: 02-02: буква-аватар (D-01) — детерминированная первая буква имени на color-accent круге; поля «аватар» в PROF-01 нет, поверхность загрузки файлов не вводится; правило определено в E-06 и переиспользовано в E-08/E-09
 - [Phase 02]: 02-02: E-09 без контактов — связь с продавцом всегда через E-07 (PII-контракт T-2-01 привязан к одному POST-действию); e-mail в профиле — только чтение (смена адреса вне v1); комментарий жалобы ≤512 — единый лимит текстовых полей
+- [Phase 02]: 02-03: REQ-нумерация снова по дословному REQUIREMENTS.md — черновик = LIST-06 (в action плана «LIST-02», тот же нумерационный сдвиг, что в 02-02); E-12 = LIST-02/04/06, покрытие LIST-01…06 полное
+- [Phase 02]: 02-03: диалог переживает hard delete (MSG-04) как заморозка — снапшот серым текстом без ссылки + бейдж MSG-DELETED + поле ввода заменяется E-15.readonly «Диалог только для чтения»; отправка запрещена сервером (дизайн-контракт фазы 10)
+- [Phase 02]: 02-03: письма включены в словарь дословно (mail.confirm.*/mail.reset.*/mail.new-message.*), приветствие без имени — PII только для доставки и контекста; mail.reset нейтральный (T-2-02); для формы добавлен form.err-message-512 (Pitfall 4)
+- [Phase 02]: 02-03: render-check 5 диаграмм §4 выполнен автоматизацией (Playwright → mermaid.live, SVG-подписи дословно, syntax error нет); GitHub-preview остаётся за человеком после одобрения push
 
 ### Pending Todos
 
@@ -109,6 +114,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-11-29T00:32:00+04:00
-Stopped at: Completed 02-02-PLAN.md
-Resume file: None (next: 02-03-PLAN.md, wave 3)
+Last session: 2026-11-29T20:38:00+04:00
+Stopped at: Completed 02-03-PLAN.md
+Resume file: None (next: 02-04-PLAN.md, wave 4)

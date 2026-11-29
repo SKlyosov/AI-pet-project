@@ -222,7 +222,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Фундамент — выбор стека и скелет проекта | 4/4 | Complete    | 2026-11-23 |
-| 2. UX — дизайн всего продукта | 2/5 | In Progress | - |
+| 2. UX — дизайн всего продукта | 3/5 | In Progress | - |
 | 3. UI — дизайн-система и страницы на фикстурах | 0/? | Not started | - |
 | 4. Аккаунты и профиль (Identity & Profile) | 0/? | Not started | - |
 | 5. Справочники администратора | 0/? | Not started | - |
