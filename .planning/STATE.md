@@ -3,17 +3,17 @@ gsd_state_version: "1.0"
 current_phase: 2
 current_phase_name: UX — дизайн всего продукта
 status: executing
-stopped_at: Completed 02-04-PLAN.md
-last_updated: "2026-11-29T21:45:00+04:00"
+stopped_at: Completed 02-05-PLAN.md (фаза 2 исполнена 5/5 — ожидает итогового ревью пользователя и /gsd-verify-work 2)
+last_updated: "2026-11-29T21:55:00+04:00"
 last_activity: 2026-11-29
-last_activity_desc: Plan 02-04 executed — DESIGN.md §5 полная матрица SC-3 (40 строк), §6 полный словарь + тон (D-11)
-state_head: 4485bdf
+last_activity_desc: Plan 02-05 executed — DESIGN.md §7 админ-процессы Django Admin, §8 финальный контраст-чеклист, §9 трассировка 33 REQ + чеклист приёмки; фаза 2 закрыта по объёму (5/5)
+state_head: c9597f8
 progress:
   total_phases: 12
   completed_phases: 1
   total_plans: 9
-  completed_plans: 8
-  percent: 8
+  completed_plans: 9
+  percent: 9
 ---
 
 # Project State
@@ -28,16 +28,16 @@ See: .planning/PROJECT.md (updated 2026-11-23)
 ## Current Position
 
 Phase: 2 (UX — дизайн всего продукта) — EXECUTING
-Plan: 5 of 5
-Status: Executing Phase 2 (02-01, 02-02, 02-03, 02-04 complete)
-Last activity: 2026-11-29 — Plan 02-04 executed: DESIGN.md §5 полная матрица SC-3, §6 полный словарь микрокопий + тон
+Plan: 5 of 5 complete
+Status: Executing Phase 2 (02-01, 02-02, 02-03, 02-04, 02-05 complete — фаза исполнена; открыто итоговое ревью пользователя по §9.2 DESIGN.md → /gsd-verify-work 2)
+Last activity: 2026-11-29 — Plan 02-05 executed: §7 админ-процессы Django Admin, §8 финальный контраст-чеклист, §9 трассировка 33 REQ; финальный diff-гейт 802063f зелёный (SC-5)
 
-Progress: [█░░░░░░░░░] 8%
+Progress: [█░░░░░░░░░] 9%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 7
+- Total plans completed: 9
 - Average duration: —
 - Total execution time: —
 
@@ -64,6 +64,7 @@ Progress: [█░░░░░░░░░] 8%
 | Phase 02 P02 | 12min | 2 tasks | 1 file (docs/DESIGN.md) |
 | Phase 02 P03 | 25min | 3 tasks | 1 file (docs/DESIGN.md) |
 | Phase 02 P04 | 18min | 2 tasks | 1 file (docs/DESIGN.md) |
+| Phase 02 P05 | 10min | 2 tasks | 1 file (docs/DESIGN.md) |
 
 ## Accumulated Context
 
@@ -102,6 +103,10 @@ Recent decisions affecting current work:
 - [Phase 02]: 02-04: form.err-message-512 (02-03) переименован в form.err-msg-512 — точное имя из контракта словаря плана 02-04; одно имя на одну копию, без двойников
 - [Phase 02]: 02-04: §6 тон (D-11) — эталоны LIST-QUOTA/MSG-DELETED; запрещённые обороты «В случае нарушения»/«Осуществите переход»/«Данные не соответствуют требованиям»; дословные лимиты 128/512/10 — контракт серверной валидации фаз 6/10; common.* глобальные ключи включены по прямому указанию плана (экранный ключ переопределяет общий)
 - [Phase 02]: 02-04: письма — одноразовая ссылка обозначается маркером [одноразовая ссылка] (URL генерирует фаза 4), диалоговая — [ссылка на диалог] (фаза 10); слот-нотация {Ссылка} выведена из употребления
+- [Phase 02]: 02-05: §7 — шесть таблиц «сценарий → модель/статус → переход» в терминах Django Admin (D-13/D-15): очередь Report (новый/в работе/отклонена/принята), скрытие Listing → «скрыто», блокировка User.is_banned, AuditLog-реестр, дерево Category.parent (циклы/удаление с активными), City (дубли/объединение с каноническим) — контракты фаз 5/11 без админ-мокапов и кастомизаций
+- [Phase 02]: 02-05: скрытие модератором — обратимый статус (строка остаётся в БД), противопоставлен hard delete владельца (LIST-05); владелец видит бейдж HIDDEN в E-12 — ключ проведён через строку §5.7 → словарь §6.3 (правило «словарь — реестр использованного»)
+- [Phase 02]: 02-05: §8 финальный — 12 пар обеих тем; все ratio 02-01 пересчитаны точно и подтверждены; добавлены danger/warning на surface-card (6.54/6.71, 5.93/8.08) — ошибки и предупреждения рендерятся на карточках форм; палитра §1.1 и чеклист согласованы
+- [Phase 02]: 02-05: §9 — трассировка 33/33 без красных строк (ADMN-01/02 → §7.5/§7.6, MODR-02…04 → §7.2–7.4, LIST-03/05 делят E-13); финальный diff-гейт 802063f зелёный — за фазу тронуты только .planning/ и docs/DESIGN.md (SC-5, критерий 5); пуш/CI вне скоупа фазы
 
 ### Pending Todos
 
@@ -119,6 +124,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-11-29T21:45:00+04:00
-Stopped at: Completed 02-04-PLAN.md
-Resume file: None (next: 02-05-PLAN.md, wave 5)
+Last session: 2026-11-29T21:55:00+04:00
+Stopped at: Completed 02-05-PLAN.md — Phase 2 executed (5/5); открыто итоговое ревью пользователя по чеклисту §9.2 DESIGN.md, затем /gsd-verify-work 2
+Resume file: None (next: ревью пользователя → /gsd-verify-work 2 → /gsd-plan-phase 3)
