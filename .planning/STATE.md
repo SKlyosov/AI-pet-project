@@ -3,16 +3,16 @@ gsd_state_version: "1.0"
 current_phase: 2
 current_phase_name: UX — дизайн всего продукта
 status: executing
-stopped_at: Completed 02-03-PLAN.md
-last_updated: "2026-11-29T20:38:00+04:00"
+stopped_at: Completed 02-04-PLAN.md
+last_updated: "2026-11-29T21:45:00+04:00"
 last_activity: 2026-11-29
-last_activity_desc: Plan 02-03 executed — DESIGN.md §3.3 cards E-11…E-15, §4 five transition maps, mail.* dictionary
-state_head: 0fb78d02e9eb3a464eec5729bac3a9033182401e
+last_activity_desc: Plan 02-04 executed — DESIGN.md §5 полная матрица SC-3 (40 строк), §6 полный словарь + тон (D-11)
+state_head: 4485bdf
 progress:
   total_phases: 12
   completed_phases: 1
   total_plans: 9
-  completed_plans: 7
+  completed_plans: 8
   percent: 8
 ---
 
@@ -28,9 +28,9 @@ See: .planning/PROJECT.md (updated 2026-11-23)
 ## Current Position
 
 Phase: 2 (UX — дизайн всего продукта) — EXECUTING
-Plan: 4 of 5
-Status: Executing Phase 2 (02-01, 02-02, 02-03 complete)
-Last activity: 2026-11-29 — Plan 02-03 executed: DESIGN.md §3.3 E-11…E-15, §4 пять карт SC-2, mail.*-словарь
+Plan: 5 of 5
+Status: Executing Phase 2 (02-01, 02-02, 02-03, 02-04 complete)
+Last activity: 2026-11-29 — Plan 02-04 executed: DESIGN.md §5 полная матрица SC-3, §6 полный словарь микрокопий + тон
 
 Progress: [█░░░░░░░░░] 8%
 
@@ -63,6 +63,7 @@ Progress: [█░░░░░░░░░] 8%
 | Phase 02 P01 | 23min | 2 tasks | 1 file (docs/DESIGN.md) |
 | Phase 02 P02 | 12min | 2 tasks | 1 file (docs/DESIGN.md) |
 | Phase 02 P03 | 25min | 3 tasks | 1 file (docs/DESIGN.md) |
+| Phase 02 P04 | 18min | 2 tasks | 1 file (docs/DESIGN.md) |
 
 ## Accumulated Context
 
@@ -97,6 +98,10 @@ Recent decisions affecting current work:
 - [Phase 02]: 02-03: диалог переживает hard delete (MSG-04) как заморозка — снапшот серым текстом без ссылки + бейдж MSG-DELETED + поле ввода заменяется E-15.readonly «Диалог только для чтения»; отправка запрещена сервером (дизайн-контракт фазы 10)
 - [Phase 02]: 02-03: письма включены в словарь дословно (mail.confirm.*/mail.reset.*/mail.new-message.*), приветствие без имени — PII только для доставки и контекста; mail.reset нейтральный (T-2-02); для формы добавлен form.err-message-512 (Pitfall 4)
 - [Phase 02]: 02-03: render-check 5 диаграмм §4 выполнен автоматизацией (Playwright → mermaid.live, SVG-подписи дословно, syntax error нет); GitHub-preview остаётся за человеком после одобрения push
+- [Phase 02]: 02-04: §5 — полная матрица SC-3 (40 строк, 7 групп) с поведением «серверное действие + визуализация»; написаны строки, отложенные карточками «на план 02-04»: 429 входа/восстановления (новый form.err-429), сессия истекла → E-03 с возвратом (V3), пагинация вне диапазона, заблокированный продавец, дубликат жалобы
+- [Phase 02]: 02-04: form.err-message-512 (02-03) переименован в form.err-msg-512 — точное имя из контракта словаря плана 02-04; одно имя на одну копию, без двойников
+- [Phase 02]: 02-04: §6 тон (D-11) — эталоны LIST-QUOTA/MSG-DELETED; запрещённые обороты «В случае нарушения»/«Осуществите переход»/«Данные не соответствуют требованиям»; дословные лимиты 128/512/10 — контракт серверной валидации фаз 6/10; common.* глобальные ключи включены по прямому указанию плана (экранный ключ переопределяет общий)
+- [Phase 02]: 02-04: письма — одноразовая ссылка обозначается маркером [одноразовая ссылка] (URL генерирует фаза 4), диалоговая — [ссылка на диалог] (фаза 10); слот-нотация {Ссылка} выведена из употребления
 
 ### Pending Todos
 
@@ -114,6 +119,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-11-29T20:38:00+04:00
-Stopped at: Completed 02-03-PLAN.md
-Resume file: None (next: 02-04-PLAN.md, wave 4)
+Last session: 2026-11-29T21:45:00+04:00
+Stopped at: Completed 02-04-PLAN.md
+Resume file: None (next: 02-05-PLAN.md, wave 5)
